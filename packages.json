@@ -1,0 +1,6 @@
+{
+    "packages":[
+        {"name": "tuxsay", "path": "~/packages/bundles/tuxsay", "build": true, "startup": "run.sh"},
+        {"name": "greet", "path": "~/packages/bundles/greet", "build": false, "startup": "run.sh"}
+    ]
+}
